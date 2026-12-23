@@ -1,3 +1,10 @@
+
+
+https://github.com/user-attachments/assets/fa47d06b-0aad-407a-9cfb-32ed64990d3f
+
+
+
+
 # NOCA Lite for Zeron
 
 [Download the signed plugin](https://github.com/Master0fFate/NOCA-lite-zeron/releases/download/v1.0.0/noca-lite-1.0.0.zeron-plugin) · [NVIDIA NOCA Lite documentation](https://docs.nvidia.com/noca/docs/how-it-works/agent/lite-mode) · [Release notes](https://github.com/Master0fFate/NOCA-lite-zeron/releases/tag/v1.0.0)
